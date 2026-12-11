@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Archives and local leftovers (this repo holds only the built game)
+*.zip
+node_modules/
+*.log

@@ -1,0 +1,150 @@
+Frostcrown Pixel 字体声明 / Font Notice
+
+本文件说明《霜冠城堡》界面字体 Frostcrown Pixel 的来源、许可与生成方式。先中文，后英文。
+This file describes the origin, license and build of Frostcrown Pixel, the interface font of
+Frostcrown Castle. Chinese first, English below.
+
+======================================================================
+中文
+======================================================================
+
+1. 随附的字体
+   字体族名 Frostcrown Pixel，完整名 Frostcrown Pixel Regular，PostScript 名
+   FrostcrownPixel-Regular，只有 Regular 一种字重。字体文件位于发布包的 assets/ 目录，
+   文件名以 frostcrown-pixel 开头、以 .woff2 结尾，中间是构建工具加入的内容哈希。
+
+2. 原字体
+   名称：缝合像素字体 / Fusion Pixel Font
+   作者：TakWolf
+   版本：2026.11.10
+   变体：12 像素、比例模式（proportional）、简体中文字形（zh_hans）
+   源文件：fusion-pixel-12px-proportional-zh_hans.ttf
+   源文件 SHA-256：7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e
+   项目主页：https://github.com/TakWolf/fusion-pixel-font
+   发布包：https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip
+   许可：SIL Open Font License 1.1（OFL 1.1）
+   版权声明：Copyright (c) 2022, TakWolf (https://takwolf.com).
+
+3. 随附的许可文件
+   licenses/fusion-pixel-font/ 中的 4 个文件取自上述发布包，内容逐字节未改：
+   - OFL.txt：缝合像素字体（Fusion Pixel Font）；发布包内路径 OFL.txt
+   - ark-pixel-OFL.txt：方舟像素字体（Ark Pixel Font）；发布包内路径 LICENSES/ark-pixel/OFL.txt
+   - cubic-11-OFL.txt：Cubic 11，并含 JF Dot M+H 12 与 M+ BITMAP FONTS 的声明；
+     发布包内路径 LICENSES/cubic-11/OFL.txt
+   - galmuri-LICENSE.txt：Galmuri；发布包内路径 LICENSES/galmuri/LICENSE.txt
+   缝合像素字体以方舟像素字体为基础，并用其他字体补充字形，所以原发布包附带这些组成字体的
+   许可文件，本发布包全部随附。每个文件开头是版权与授权声明，其后是 OFL 1.1 全文。
+
+4. 修改与改名
+   Frostcrown Pixel 是缝合像素字体的修改版（OFL 所称的 Modified Version）。改动如下：
+   - 只保留本游戏文字用到的字符；保留下来的字形轮廓与字宽未改；
+   - 只保留基本 TrueType 表（cmap、glyf、loca、head、hhea、hmtx、maxp、name、OS/2、post），
+     不含原字体的 GPOS（含字偶距）、GSUB 与竖排度量表（vhea、vmtx），也不含 hinting；
+   - 名称表中的字体族名、完整名、PostScript 名、唯一标识与描述改为 Frostcrown Pixel 的值，
+     版权、版本、制作者与设计者、网址和许可说明保持原文；
+   - 以 WOFF2 格式编码。
+   OFL 常见问题（OFL-FAQ）建议修改版使用新名称，所以本子集不使用原字体名。它不是原版
+   缝合像素字体。本文件提到原作者只为说明来源与致谢；原作者没有参与本游戏，也没有为本游戏
+   或本子集背书。
+
+5. 保留字体名（Reserved Font Name）
+   4 个许可文件在许可正文之前的版权声明段中都没有声明保留字体名；“Reserved Font Name”
+   只出现在 OFL 正文的通用条款里。即便如此，本子集仍按第 4 条改名。
+
+6. 子集的生成方式
+   子集由本项目源码中的开发脚本生成（命令 npm run font，脚本 tools/font/build-font.ts）：
+   - 核对源 TTF 与 4 个许可文件的 SHA-256，并确认版权声明段中没有保留字体名；
+   - 由 tools/font/charset.ts 收集字符清单：游戏中英文词典的全部文本，src/ 下 TypeScript
+     源码（布局实验台 src/lab.ts 除外）的字符串与模板字面量，index.html 的文本与属性值，
+     界面样式表 src/ui/ui.css 中 content 属性的字符串，以及可打印 ASCII（U+0020–U+007E）；
+     项目的字形覆盖测试使用同一份清单；
+   - 用 fonteditor-core 2.6.3 生成子集（hinting: false，kerning: false），改写名称表并编码为
+     WOFF2；
+   - 同一源文件与同一字符清单得到逐字节相同的文件；结果超过 1,048,576 字节时脚本不输出。
+   首次生成于 2026-12-02，含 1,300 个字符，共 50,484 字节。游戏文字改动后会重新生成，
+   随附文件的字符数与大小可能与此不同。
+
+7. 使用与再分发
+   原字体、各组成字体与本子集都继续以 SIL Open Font License 1.1 授权：可以使用、修改和
+   再分发，也可以随软件一起捆绑、分发或出售，但字体（含本子集）不得单独出售；每份副本
+   都须附带版权声明与许可全文，且只能以 OFL 1.1 分发。条款以 licenses/fusion-pixel-font/
+   中的许可全文为准。
+
+======================================================================
+English
+======================================================================
+
+1. Font shipped
+   Family Frostcrown Pixel, full name Frostcrown Pixel Regular, PostScript name
+   FrostcrownPixel-Regular; Regular is the only style. The font file is in the assets/ folder
+   of the release package. Its name starts with frostcrown-pixel and ends with .woff2; the part
+   in between is a content hash added by the build tool.
+
+2. Original font
+   Name: Fusion Pixel Font (缝合像素字体)
+   Author: TakWolf
+   Version: 2026.11.10
+   Variant: 12px, proportional, Simplified Chinese glyph forms (zh_hans)
+   Source file: fusion-pixel-12px-proportional-zh_hans.ttf
+   Source file SHA-256: 7e93fedda2c55bb37badb2262aaf43b08e3cb5976a0e3de2d90986ce59fe902e
+   Homepage: https://github.com/TakWolf/fusion-pixel-font
+   Release: https://github.com/TakWolf/fusion-pixel-font/releases/download/2026.11.10/fusion-pixel-font-12px-proportional-ttf-v2026.11.10.zip
+   License: SIL Open Font License 1.1 (OFL 1.1)
+   Copyright: Copyright (c) 2022, TakWolf (https://takwolf.com).
+
+3. License files shipped
+   The 4 files in licenses/fusion-pixel-font/ are byte-for-byte copies from the release above:
+   - OFL.txt: Fusion Pixel Font; path in the release OFL.txt
+   - ark-pixel-OFL.txt: Ark Pixel Font; path in the release LICENSES/ark-pixel/OFL.txt
+   - cubic-11-OFL.txt: Cubic 11, including the JF Dot M+H 12 and M+ BITMAP FONTS notices;
+     path in the release LICENSES/cubic-11/OFL.txt
+   - galmuri-LICENSE.txt: Galmuri; path in the release LICENSES/galmuri/LICENSE.txt
+   Fusion Pixel Font is built on Ark Pixel Font and fills in glyphs from other fonts, so its
+   release carries the license files of these component fonts; all of them are shipped here.
+   Each file starts with copyright and permission notices, followed by the full OFL 1.1 text.
+
+4. Modifications and renaming
+   Frostcrown Pixel is a modified version of Fusion Pixel Font ("Modified Version" in the OFL).
+   The changes:
+   - Only the characters the game's text uses are kept. The kept glyph outlines and advance
+     widths are unchanged.
+   - Only the basic TrueType tables are kept (cmap, glyf, loca, head, hhea, hmtx, maxp, name,
+     OS/2, post). The source's GPOS (including kerning), GSUB and vertical metrics (vhea, vmtx)
+     are left out, and the subset has no hinting.
+   - In the name table, the family name, full name, PostScript name, unique ID and description
+     are replaced with Frostcrown Pixel values. The copyright, version, manufacturer and
+     designer, URLs and license entries are kept as they were.
+   - The font is encoded as WOFF2.
+   The OFL FAQ recommends a new name for modified versions, so this subset does not use the
+   original font name. It is not the original Fusion Pixel Font. The original authors are named
+   in this file only to credit their work; they did not take part in this game and do not
+   endorse the game or this subset.
+
+5. Reserved Font Name
+   None of the 4 license files declares a Reserved Font Name in its copyright section, the text
+   before the license itself. The phrase "Reserved Font Name" appears only in the general terms
+   of the OFL text. The subset is renamed anyway (see 4).
+
+6. How the subset is made
+   A development script in this project's source tree builds it (command npm run font, script
+   tools/font/build-font.ts):
+   - It checks the SHA-256 of the source TTF and the 4 license files, and that no copyright
+     section declares a Reserved Font Name.
+   - tools/font/charset.ts collects the character list: all text of the game's Chinese and
+     English dictionary; string and template literals in the TypeScript sources under src/
+     (except the layout lab, src/lab.ts); text and attribute values of index.html; content
+     strings in the UI stylesheet src/ui/ui.css; and printable ASCII (U+0020-U+007E). The
+     project's glyph coverage test uses the same list.
+   - fonteditor-core 2.6.3 subsets the font (hinting: false, kerning: false), rewrites the name
+     table and encodes the WOFF2 file.
+   - The same source file and character list give a byte-identical file. The script writes no
+     output larger than 1,048,576 bytes.
+   The first build, on 2026-12-02, held 1,300 characters in 50,484 bytes. The subset is rebuilt
+   when the game's text changes, so the shipped file may differ in character count and size.
+
+7. Use and redistribution
+   The original font, its component fonts and this subset all remain under the SIL Open Font
+   License 1.1. They may be used, modified and redistributed, and bundled, redistributed or
+   sold with software, but the fonts, this subset included, may not be sold by themselves.
+   Every copy must include the copyright notices and the license, and may be distributed only
+   under the OFL 1.1. The license texts in licenses/fusion-pixel-font/ are authoritative.

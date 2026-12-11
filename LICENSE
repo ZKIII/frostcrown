@@ -1,0 +1,24 @@
+Copyright (c) 2026 ZKIII. All rights reserved.
+
+Frostcrown (霜冠城堡), including its code, pixel art, story, text and other
+content in this repository, is provided so that it can be played in a web
+browser. You may play the game and share links to it.
+
+You may not copy, modify, redistribute, sublicense or sell this software or
+its content, in whole or in part, or use it to create derivative works,
+without prior written permission from the copyright holder.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+Third-party components
+----------------------
+The bundled pixel font (Fusion Pixel Font, including glyphs from Ark Pixel
+Font, Cubic 11 and Galmuri) is licensed under the SIL Open Font License 1.1.
+Its license texts are in the licenses/ directory and are not affected by the
+terms above.
